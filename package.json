@@ -8,6 +8,6 @@
     "build": "idoc"
   },
   "devDependencies": {
-    "idoc": "^1.26.6"
+    "idoc": "^2.0.0"
   }
 }
